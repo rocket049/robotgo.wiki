@@ -11,7 +11,7 @@ img1 := robotgo.ToImage(p1)
 ......
 ```
 
-In order to use it, you shoud add these codes into your go.mod file because my pull request have not been merged now.
+In order to use it, you shoud add these codes into your go.mod file because my pull request have not been merged now. It will be merged in release after v0.91.0.
 
 ```
 require github.com/go-vgo/robotgo v0.91.0
